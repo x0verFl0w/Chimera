@@ -1,0 +1,48 @@
+# Build output
+build/
+out/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.idb
+
+# Compiled binaries
+*.exe
+*.dll
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
+ipch/
+x64/
+Debug/
+Release/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install_manifest.txt
+CTestTestfile.cmake
+_deps/
+
+# Shellcode binaries — do not commit actual payloads
+shellcode/*.bin
+shellcode/*.raw
+
+# IDE / OS
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credentials / sensitive
+*.env
+secrets.*
